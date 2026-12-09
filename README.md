@@ -9,7 +9,7 @@ Exploratory analysis of the **statements of reasons (SoRs)** that online platfor
 The notebooks look at the free text fields in which platforms state the grounds, explanations and facts behind
 their moderation decisions.
 
-This repository accompanies the article [**In Search of Reason. Are Statements of Reason Under the Digital Services Act a Valuable Source of Information on Content Moderation Practices?**](https://doi.org/10.2139/ssrn.5257655). It contains the notebooks
+This repository accompanies the article [**In Search of Reason. Are Statements of Reason Under the Digital Services Act a Valuable Source of Information on Content Moderation Practices?**](https://doi.org/10.2139/ssrn.5257655) It contains the notebooks
 behind the analyses and the scripts used to obtain the data. It is aimed at showcasing the outputs of the exploratory study on the data extracted from the DSA Database.
 
 The study was carried out twice:
