@@ -20,7 +20,7 @@ The study was carried out twice:
 | **2026 follow-up study** | 01/11/2026–07/11/2026 |
 
 **Read the notebooks online (no installation needed):**
-hhttps://DKuba24.github.io/in-search-of-reason-dsa/
+https://DKuba24.github.io/in-search-of-reason-dsa/
 
 ## Platforms and notebooks
 
@@ -124,7 +124,8 @@ You may cite the article (for the findings), this repository (for the full detai
 
 <!--**The notebooks and scripts (this repository)**:
 > Drąg, Jakub (2026). *In Search of Reason – DSA Transparency Database exploratory study* (Version 1.0.0)
-> [Software/Notebooks]. Zenodo. https://doi.org/10.5281/zenodo.[[XXXXXXX]]-->
+> [Software/Notebooks]. Zenodo. https://doi.org/10.5281/zenodo.[[XXXXXXX]]
+-->
 
 GitHub also offers a "Cite this repository" button (right-hand side of the repository page), generated from `CITATION.cff`.
 
