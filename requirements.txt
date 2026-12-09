@@ -1,0 +1,14 @@
+# Python 3.12 was used for the analyses (kernel 3.12.1).
+# Install with:  pip install -r requirements.txt
+
+# --- needed to open and run the notebooks ---
+pandas
+numpy
+jupyterlab
+
+# --- needed only for scripts/Statement_downloader.py ---
+requests
+beautifulsoup4
+
+# All notebooks use the same libraries (random and os are part of Python itself).
+# Optional: pin the versions you used, e.g. pandas==X.Y.Z, numpy==X.Y.Z
